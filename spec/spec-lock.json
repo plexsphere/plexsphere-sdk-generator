@@ -2,6 +2,6 @@
   "source": "https://api.plexsphere.com/plexsphere-v1.yaml",
   "file": "spec/plexsphere-v1.yaml",
   "apiVersion": "v1",
-  "sha256": "2a12731d54ea06cb76481a3f95942b2142cc8febc102cc14b9138e745cd0ba52",
-  "fetchedAt": "2026-09-24T19:45:27Z"
+  "sha256": "da9a561ad71432fb2d0d53c7c813b2fc84a3229bf82c23cf74264a3a411af8fc",
+  "fetchedAt": "2026-12-14T06:01:10Z"
 }
